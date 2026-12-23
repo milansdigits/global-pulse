@@ -37,7 +37,7 @@ the Methods link to every one of them.
    short questions; answer them in your own words.
 3. We answer in the same issue.
 
-Not on GitHub? The page itself has a form at its foot for notes and suggestions.
+Not on GitHub? The page itself has a form at its foot, "Suggest an improvement".
 
 ## What happens to a proposal
 
@@ -72,7 +72,7 @@ Everything in this repository is offered under
 published on the site and keeps the notice at its own top. By opening an issue or a pull
 request you agree that what you write here is offered under the same CC BY 4.0 licence.
 
-The copy of the Methods here is the one that was live on 22 December 2026. The live one is at
+The copy of the Methods here is the one that was live on 23 December 2026. The live one is at
 <https://globalpulse.flowingdigits.com/methods.md>; if the two differ, the live one counts.
 
 ## Contact

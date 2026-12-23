@@ -6,14 +6,14 @@ How to cite: If you use these methods, figures or visuals, please credit: Global
 
 © 2026 Flowing Digits. This text and the page's own design and wording: all rights reserved; you may quote them with credit. Data and text from the sources named keep their own licences: text adapted from Wikipedia stays under CC BY-SA 4.0, and material under a non-commercial licence stays non-commercial. Use for training AI models is reserved (also within the meaning of Article 4(3) of EU Directive 2019/790); reading, searching and quoting with credit are welcome.
 
-Last reviewed: 22 December 2026
+Last reviewed: 23 December 2026
 
 **Please read with this in mind.**
 - Every figure is shown as its source publishes it and can be late, revised or wrong. Changes, ranges, indices and shares worked out from those figures are our own calculations, and can be wrong too. The page is offered as it is, with no guarantee that it is complete, current or free of errors.
 - Nothing here is financial, medical, safety, travel or any other advice. Do not base a decision on it; go to the source, which each card links.
 - Global Pulse is independent and non-commercial: no advertising, nothing sold, no paid access. It is not affiliated with, sponsored or endorsed by any source, organisation or company named. Names of indices, products and organisations belong to their owners and are used only to say what a figure is.
 - Parts of the page are compiled with an AI assistant working to written rules: the lists of events drawn from the news, and the short summaries of news stories. The sections below say where. The statistical series (prices, wages, rates, disease, disaster and population data) are read from their sources by program; a few yearly world totals are entered from the reports named.
-- **Corrections and rights.** If something is wrong, out of date, unfair to you, or uses your material in a way you object to, write to globalpulse@flowingdigits.com (or use "Report a problem" on the page). It will be looked at and, where right, corrected or taken down.
+- **Corrections and rights.** If something is wrong, out of date, unfair to you, or uses your material in a way you object to, write to globalpulse@flowingdigits.com (or use "Suggest an improvement" at the foot of the page, which is also the place for a better source or a better way to count or show something). Proposals are welcome in the open as well: these Methods, the questions we would most like help with, and how a person or an AI agent can propose an improvement are at https://github.com/milansdigits/global-pulse. It will be looked at and, where right, corrected or taken down.
 
 ---
 
