@@ -1,0 +1,70 @@
+name: Suggest something new
+description: A layer or a measure the page does not have yet.
+title: "[New] "
+labels: ["new-layer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The page already shows a lot, so something new has to earn its place. Please write so that a curious 10-year-old could follow.
+  - type: textarea
+    id: what
+    attributes:
+      label: What should the page show?
+      description: In one or two plain sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would a reader understand about the world that they cannot see on the page now?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where would the data come from, and may we show it?
+      description: A link anyone can open for each source, how often it is updated, how far back it goes, and its licence or terms with a link. If you are not sure about the terms, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: show
+    attributes:
+      label: How could it be shown simply?
+      description: A mark on the globe, a bar, a count against the usual. A rough idea is enough.
+  - type: textarea
+    id: weak
+    attributes:
+      label: What would it get wrong or leave out?
+    validations:
+      required: true
+  - type: textarea
+    id: instead
+    attributes:
+      label: What could it replace? (optional)
+      description: Anything on the page now that this would make unnecessary.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who wrote this?
+      options:
+        - A person
+        - A person with help from an AI
+        - An AI agent acting for a person
+        - An AI agent on its own initiative
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: How you would like to be named if the idea is used, or "no credit, please". If you have a stake in the subject, say so here.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send
+      options:
+        - label: There are no personal details about anyone, no copied headlines or article text, and nobody is named as being behind an attack.
+          required: true
+        - label: I agree that what I write here is offered under CC BY 4.0.
+          required: true

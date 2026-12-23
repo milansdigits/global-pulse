@@ -1,0 +1,32 @@
+name: Report a mistake
+description: Something on the page is wrong, out of date or misleading.
+title: "[Mistake] "
+labels: ["mistake"]
+body:
+  - type: textarea
+    id: where
+    attributes:
+      label: Where on the page?
+      description: Which view, which mark or card, which country. A link from the page's Share button helps.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What should it say, and how do you know?
+      description: A link to a public source, please.
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send
+      options:
+        - label: There are no personal details about anyone in this report.
+          required: true

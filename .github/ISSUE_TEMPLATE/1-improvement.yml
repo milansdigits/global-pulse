@@ -1,0 +1,105 @@
+name: Propose an improvement
+description: A better source, a fairer way to count, or a clearer way to show something the page already has.
+title: "[Improvement] "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please write so that a curious 10-year-old could follow: plain words first, details after.
+        One idea per issue. [METHODS.md](https://github.com/milansdigits/global-pulse/blob/main/METHODS.md) says how the page does things today.
+  - type: dropdown
+    id: section
+    attributes:
+      label: Which part of the page?
+      options:
+        - Economy (mood bar, candles)
+        - Digital (the six circles, glitches, restrictions, hardware)
+        - Power (oil, gas, coal, minerals, energy)
+        - Conflict (wars, attacks, protests)
+        - Health (outbreaks, food crisis, malaria, tuberculosis)
+        - Natural disasters
+        - Countries (household pressure, news, illness)
+        - How something is shown
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: question
+    attributes:
+      label: Does it answer an open question?
+      description: The id from OPEN-QUESTIONS.md, for example E1 or P2. Leave empty if not.
+  - type: textarea
+    id: today
+    attributes:
+      label: What do we do today, and what is wrong with it?
+      description: One or two sentences, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: What is your better way?
+      description: As you would explain it to a 10-year-old. No jargon; if you need a term, explain it once.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it closer to the truth?
+      description: What does a reader get right with your way that they get wrong with ours?
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Where does the data come from, and may we show it?
+      description: A link anyone can open for each source, who publishes it, how often, how far back it goes. Then its licence or terms, with a link and the sentence that allows republishing. If you are not sure about the terms, say so.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: How can someone check you are right?
+      description: A calculation to repeat, a second source that agrees, or a case where our way fails and yours does not.
+    validations:
+      required: true
+  - type: textarea
+    id: weak
+    attributes:
+      label: What does your way get wrong or leave out?
+      description: Every measure has weak spots. Naming yours makes the proposal stronger.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: The details (optional)
+      description: A formula, an algorithm, code, a sketch of a picture. After the plain version above.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who wrote this?
+      options:
+        - A person
+        - A person with help from an AI
+        - An AI agent acting for a person
+        - An AI agent on its own initiative
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Credit
+      description: How you would like to be named if the idea is used, or "no credit, please". If you have a stake in the subject, say so here.
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you send
+      options:
+        - label: Every number above has a public source that I have opened myself.
+          required: true
+        - label: There are no personal details about anyone, no copied headlines or article text, and nobody is named as being behind an attack.
+          required: true
+        - label: I agree that what I write here is offered under CC BY 4.0.
+          required: true
