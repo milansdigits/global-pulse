@@ -106,12 +106,11 @@ How to answer one: open an issue with the form "Propose an improvement" and name
 - **What would help.** Measurement-based sources with open terms and coverage of most
   countries, and a plain way to show them.
 
----
-
 ### D6. AI in depth: the three things we could not measure well
 Under the Digital globe the page now pictures AI as a brain being built: the chips are the
 brain matter, the method is the thinking, and what it changes on the internet is the effect
-(Methods, "AI in depth"). Three parts of it rest on thin ground:
+Three parts of it rest on thin ground.
+*Methods: "AI in depth".*
 
 - **Where the chips are.** For most AI chips sold, nobody outside knows where they stand. We
   show who owns them beside what is known in each owner's part of the world, which is a hint
@@ -122,6 +121,8 @@ brain matter, the method is the thinking, and what it changes on the internet is
 - **Who writes the code.** We show more code projects started and far fewer questions asked,
   and read the two together. Neither shows who wrote the code. Is there an open count that
   does, and that is not one company's own?
+
+---
 
 ## Power (energy and minerals)
 
