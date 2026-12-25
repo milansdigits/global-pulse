@@ -542,7 +542,7 @@ What does not count: product launches, funding, lawsuits and regulation, unconfi
 
 **Shows.** A third view of the globe. Selecting the chip sign beside the globe switch opens it: the usual keys, the economy bar, the news, the everyday moments and the night image step aside. The view has three keys, each a group of layers with its own colour:
 
-- **Glitches** (white): what was broken into, went down or was cut. The attacks and breaches of the last 30 days per country, the AI incidents of the same days per country, the internet outages (above; the same outages as on the usual globe, here as a flicker of the country's colour), the cloud outages and, switched off until asked for, the undersea cables reported damaged (each below). The figure on the key adds up what these five layers have, the damaged cables included also while they are switched off.
+- **Glitches** (white): what was broken into, went down or was cut. The attacks and breaches of the last 30 days per country, the AI incidents of the same days per country, the internet outages (above; the same outages as on the usual globe, here as a flicker of the country's colour), the cloud outages and the undersea cables reported damaged (each below). The figure on the key adds up what these five layers have, a layer included also while it is switched off.
 - **Restrictions** (shown as darkness): the countries whose government blocks websites (a yearly rating, below).
 - **Hardware** (in the view's running colours): what the internet runs on. Undersea cables (as a picture, below), the largest AI data centres, the chain that makes AI chips and, switched off until asked for, the chip factories of every kind and the internet exchanges (each below).
 
@@ -618,7 +618,7 @@ The globe switch, or the chip sign again, leads back to the usual view, with its
 
 ### Undersea cables reported damaged (small white dots; a test, off until switched on)
 
-**Shows.** Undersea telecommunication cables reported cut or damaged, as a small white dot near where the damage was reported. The layer is switched off when the view opens. Shown are faults not yet reported repaired, and faults repaired in the last 30 days (fainter). Faults within about a degree of one another share one mark, which is longer; its card lists each cable with the day of the fault, where it was, what is known and a link to the report. The key counts the cables.
+**Shows.** Undersea telecommunication cables reported cut or damaged, as a small white dot near where the damage was reported. Shown are faults not yet reported repaired, and faults repaired in the last 30 days (fainter). Faults within about a degree of one another share one mark, which is longer; its card lists each cable with the day of the fault, where it was, what is known and a link to the report. The key counts the cables.
 
 **Sources.** For the seas around Taiwan, the list of cable faults kept by [Taiwan's Ministry of Digital Affairs](https://moda.gov.tw/major-policies/subseacable/fault/1749) (CC0 1.0), which gives each fault's day, its distance from a landing point and the expected repair. Elsewhere, operators' and regulators' notices: the public notices of cable operators and telecom regulators, and news reports of them, each linked on the card. An AI assistant gathers all of these and writes the card's lines in our own words.
 
