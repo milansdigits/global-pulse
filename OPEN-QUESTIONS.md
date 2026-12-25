@@ -108,6 +108,21 @@ How to answer one: open an issue with the form "Propose an improvement" and name
 
 ---
 
+### D6. AI in depth: the three things we could not measure well
+Under the Digital globe the page now pictures AI as a brain being built: the chips are the
+brain matter, the method is the thinking, and what it changes on the internet is the effect
+(Methods, "AI in depth"). Three parts of it rest on thin ground:
+
+- **Where the chips are.** For most AI chips sold, nobody outside knows where they stand. We
+  show who owns them beside what is known in each owner's part of the world, which is a hint
+  and not a map. Is there an open source that places more of them?
+- **How fast the method improves.** Our figure was estimated for 2012 to 2023 and is carried
+  forward. Is there a published, open figure for the years since, above all for the largest
+  systems?
+- **Who writes the code.** We show more code projects started and far fewer questions asked,
+  and read the two together. Neither shows who wrote the code. Is there an open count that
+  does, and that is not one company's own?
+
 ## Power (energy and minerals)
 
 The whole section is open. Its main sources are old, and we would like to know both where newer
