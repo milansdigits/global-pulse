@@ -6,7 +6,7 @@ How to cite: If you use these methods, figures or visuals, please credit: Global
 
 © 2026 Flowing Digits. This text and the page's own design and wording: all rights reserved; you may quote them with credit. Data and text from the sources named keep their own licences: text adapted from Wikipedia stays under CC BY-SA 4.0, and material under a non-commercial licence stays non-commercial. Use for training AI models is reserved (also within the meaning of Article 4(3) of EU Directive 2019/790); reading, searching and quoting with credit are welcome.
 
-Last reviewed: 23 December 2026
+Last reviewed: 25 December 2026
 
 **Please read with this in mind.**
 - Every figure is shown as its source publishes it and can be late, revised or wrong. Changes, ranges, indices and shares worked out from those figures are our own calculations, and can be wrong too. The page is offered as it is, with no guarantee that it is complete, current or free of errors.
@@ -19,7 +19,7 @@ Last reviewed: 23 December 2026
 
 ## 1. Globe — Conflict
 
-**The globe in general.** The sphere shows coastlines and borders from Natural Earth (public domain, via world-atlas) and, in the night view, a picture of the Earth at night that Global Pulse made from NASA data (the next paragraph). Country names and capitals come from mledoze/countries (ODbL); populations from the World Bank (World Development Indicators, CC BY 4.0). Dated marks (attacks, protests, disasters, outbreaks, outages) fade with the days since they were last reported and are nearly invisible at 30 days. Every mark that stands for deaths is a circle whose **area** grows in proportion to the number of deaths, on **one scale shared by Conflict, Terre and Health**: a red, an orange and a green circle of the same size mean the same number of dead. The smallest circles are drawn at a minimum size so they stay visible.
+**The globe in general.** The sphere shows coastlines and borders from Natural Earth (public domain, via world-atlas) and, in the night view, a picture of the Earth at night that Global Pulse made from NASA data (the next paragraph). Country names and capitals come from mledoze/countries (ODbL); populations from the World Bank (World Development Indicators, CC BY 4.0). About 60 small islands and city states, too small for the globe's coastlines, can be selected too: a click near one opens it. Their outlines come from a finer edition of the same map. Dated marks (attacks, protests, disasters, outbreaks, outages) fade with the days since they were last reported and are nearly invisible at 30 days. Every mark that stands for deaths is a circle whose **area** grows in proportion to the number of deaths, on **one scale shared by Conflict, Terre and Health**: a red, an orange and a green circle of the same size mean the same number of dead. The smallest circles are drawn at a minimum size so they stay visible.
 
 **The cards on the globe.** A card opens for the mark, the area or the country under the pointer or the finger. It first gives only the main figures, each with a few words saying what it is, and the bars with their keys. Once a card has been opened with a click or a tap, each figure or section marked "+" can be opened in turn: there are the full wording, the notes on how the figure was reached and the link to its source. Where this document says "the card gives", part of it can be behind that "+". A country's card has a section each for what there is to say at the place clicked (malaria, oil, gas, coal, energy, tuberculosis, depending on the switches). On a wide screen a country's card stands beside the country, to its right where there is room, so that the outline stays in view.
 
@@ -544,7 +544,7 @@ What does not count: product launches, funding, lawsuits and regulation, unconfi
 
 - **Glitches** (white): what was broken into, went down or was cut. The attacks and breaches of the last 30 days per country, the AI incidents of the same days per country, the internet outages (above; the same outages as on the usual globe, here as a flicker of the country's colour), the cloud outages and, switched off until asked for, the undersea cables reported damaged (each below). The figure on the key adds up what these five layers have, the damaged cables included also while they are switched off.
 - **Restrictions** (shown as darkness): the countries whose government blocks websites (a yearly rating, below).
-- **Hardware** (in the view's running colours): what the internet runs on. Undersea cables (as a picture, below), the largest AI data centres, the chip factories and, switched off until asked for, the internet exchanges (each below).
+- **Hardware** (in the view's running colours): what the internet runs on. Undersea cables (as a picture, below), the largest AI data centres, the chain that makes AI chips and, switched off until asked for, the chip factories of every kind and the internet exchanges (each below).
 
 A key's switch turns its whole group off and, at the next click, back on as it was; two quick clicks turn all of the group on. Beside each key every layer has a switch of its own, and the "+" says how to read each layer's marks. The switches of the Glitches and of the undersea cables are a word alone, or a count and a word; the other switches keep a small sign, which is the legend of that layer's mark or shading.
 
@@ -691,24 +691,33 @@ The globe switch, or the chip sign again, leads back to the usual view, with its
 - Much traffic does not pass through an exchange at all, but over direct links between networks. A large diamond is a busy meeting place, not a measure of a country's internet.
 - A diamond has the colour of the land around it, only brighter: on a small screen it can be hard to tell from the land.
 
-### AI data centres (white squares; a test)
+### AI data centres (hollow white squares; a test)
 
-**Shows.** A white square, filled, on the town of each large data centre built for artificial intelligence that Epoch AI tracks. Three sizes, by the electric power the site draws now, as the key gives them; a site without an estimate is the smallest. The card gives the power, the owner and who uses it, as Epoch AI lists them.
+**Shows.** A white square, hollow, on the town of each large data centre built for artificial intelligence that Epoch AI tracks. Three sizes, by the electric power the site draws now, as the key gives them; a site without an estimate is the smallest. The card gives the power, the owner and who uses it, as Epoch AI lists them.
 
-**Source.** [Epoch AI, "AI data centers"](https://epoch.ai/data/data-centers), published online at epoch.ai (CC BY 4.0). Town positions: [GeoNames](https://www.geonames.org/) (CC BY 4.0).
+A country's card in this view adds, under its count of these sites, the power they draw together and what share that is of all the energy the country uses. For China it also gives a range for what the country's AI data centres may draw in all, because the list holds few of them. The key's "+" gives the same kind of range for the world.
+
+**Source.** [Epoch AI, "AI data centers"](https://epoch.ai/data/data-centers), published online at epoch.ai (CC BY 4.0), with its own estimates of how much of the world's AI computing the list holds ([its data page](https://epoch.ai/data/ai-data-centers); for China, [its note of September 2026](https://epoch.ai/latest/scaling-ai-data-centers-research)). Town positions: [GeoNames](https://www.geonames.org/) (CC BY 4.0). A country's energy use: the US Energy Information Administration, as for the energy bar.
 
 **Formula.** One mark per site, on the town of its address, sized by Epoch AI's estimate of its power now.
+
+The power on a country's card is the sum for the sites whose marks stand inside its outline. The share is that power, held for a whole year, against all the energy the country used in the latest full year of the energy figures.
+
+The range "in all" is our own sum, not Epoch AI's. Epoch AI estimates that its list holds 44% of the world's AI computing, somewhere between 29% and 79% (24 December 2026), and 9 to 31% of China's (September 2026). We divide the listed power by those shares, which takes the missing sites to draw power in the same proportion as their computing. These shares are read from Epoch AI's pages by an AI assistant when the list is fetched; they are not updated by a program.
 
 **Adjustments.** A site whose town could not be found is left out; the key says how many were placed. Epoch AI's notes on how sure it is of a detail are not shown.
 
 **Weak spots.**
 - This is a test. The power figures are Epoch AI's estimates from public sources, not measured values, and some sites have no estimate.
 - The list holds only the largest sites built for artificial intelligence, most of them in the United States. Ordinary data centres, and sites nobody has reported on, are not in it.
+- The ranges "in all" are rough. Epoch AI's shares are counted in computing, not in power, and its own range for the world is wide. Sites in China often run on chips that need more power for the same computing, so China's real figure may lie above the range. The list was fetched on an earlier day than the shares were read.
+- For other countries no such range is given, because Epoch AI publishes no share for them. A country with no site in the list, Russia or Saudi Arabia for example, may still have large AI data centres: the card then shows none, and says nothing about them.
+- The share of a country's energy compares electricity at the plug with all the energy the country uses, so the fuel burnt to make that electricity is more than the share suggests. It also takes every site to run at full power all year. A site that could not be placed on a town is missing from its country's sum.
 - The mark stands on the town, which can be some way from the site.
 
-### Chip factories (pink triangles; a test)
+### Chip factories (pink squares; a test)
 
-**Shows.** A pink triangle, filled, on the town of each open factory that makes chips on 300 mm wafers, the size the newest plants use. Three sizes, by the finest process the plant runs, as the key gives them. The card gives the company and plant, the finest process, the year it opened, the wafers a month and what it makes, where the list has them.
+**Shows.** A pink square, filled, on the town of each open factory that makes chips on 300 mm wafers, the size the newest plants use. Three sizes, by the finest process the plant runs, as the key gives them. The card gives the company and plant, the finest process, the year it opened, the wafers a month and what it makes, where the list has them.
 
 **Source.** Wikipedia, [List of semiconductor fabrication plants](https://en.wikipedia.org/wiki/List_of_semiconductor_fabrication_plants) (CC BY-SA 4.0): its table of open plants. Town positions: [GeoNames](https://www.geonames.org/) (CC BY 4.0).
 
@@ -720,7 +729,24 @@ The globe switch, or the chip sign again, leads back to the usual view, with its
 - This is a test. A volunteer-made list: entries may be out of date, a closed plant may still be listed as open and a new one may be missing.
 - The finest process says nothing about how much a plant makes; the wafers a month are missing for many plants and are of different years.
 - Many chips that matter, for cars and power for example, are made on smaller wafers and are not shown.
-- Several plants on one site are several triangles on the same spot.
+- Several plants on one site are several squares on the same spot.
+
+### The AI chip chain (white crosses; a test)
+
+**Shows.** Where chips for artificial intelligence are made, and what those plants depend on: 12 marks in white, the colour of the AI data centres. A cross is a plant where such chips are made, or a maker of the machines or materials those plants need; the card says which. Seven marks are a square with the cross in it: places that AI chips depend on, because nearly all of the world's supply of one step comes from there. Three are filled, with the cross cut out: Taiwan, where one company makes most of the world's most advanced chips (its plants in six towns are one mark); South Korea's memory plants, where two of the three makers of the fast memory stacked beside every AI chip are (three towns, one mark); and the one maker of the machines that print the finest chips. Four are an outlined square, a step further back: the maker of those machines' mirrors, the maker of the machines that coat a wafer before printing, the maker of an insulating film that sits under practically every AI chip, and the mining district that most of the purest quartz comes from. Such a card gives one figure, one sentence on what is done there and one on what a stop would mean, and lists the towns where a mark stands for several; behind the plus are the figure's source and date and the links. The card of Taiwan and of South Korea as countries adds a line on what the country holds. The pink squares beside them are chip factories of every kind (above).
+
+**Sources.** The sites and the steps were picked by an AI assistant, and the words on the cards are its own, from chip makers' own pages and trade press. The figures: for Taiwan, the [Semiconductor Industry Association with BCG](https://www.semiconductors.org/strengthening-the-global-semiconductor-supply-chain-in-an-uncertain-era/) (a study of 2021, with figures for 2019) and [their study of 2024](https://www.semiconductors.org/emerging-resilience-in-the-semiconductor-supply-chain/); for the printing machines and their mirrors, [ASML's own pages](https://www.asml.com/en/products/euv-lithography-systems); for memory, [Counterpoint Research](https://counterpointresearch.com/insights/global-dram-and-hbm-market-share) as reported in the press; for where the plants stand, [TSMC's list of its plants](https://www.tsmc.com/english/aboutTSMC/TSMC_Fabs); for the coating machines, the film and the memory plants, reports by [TrendForce](https://www.trendforce.com/news/) and Tom's Hardware, linked on each card; for the quartz and the makers of silicon wafers, Wikipedia.
+
+**Formula.** None: a judgement of which sites the making of AI chips runs through. One mark per company and town, on the town; Taiwan's plants are one mark in the middle of them, South Korea's memory plants one mark on one of the three towns.
+
+**Weak spots.**
+- This is a test, and a judgement, not a measurement or a full list. Left out: the companies that design the chips, China's own makers of AI chips (which plants make them is not confirmed by the companies), the third maker of AI memory, whose plants for it we could not confirm from a published source, and many smaller suppliers.
+- The figure for Taiwan is for 2019; plants built since in other countries have lowered its share, by how much is not known here.
+- Several figures are as reported by the trade press, not the companies' own, and "nearly all" rests on such reports. Which plant makes what changes from year to year.
+- What a stop at one of these places would mean is the assistant's own reading, in one line; it is not a forecast, and how long stocks or other makers could cover a gap is not known here.
+- "The leading AI chips" means those of the largest designers. Chips made in China without the newest printing machines are not covered by that sentence.
+- The towns are the companies' own addresses as the assistant knows them; not every one was checked against a page. A mark stands on one town, while a company's plants are often spread over a region.
+- The cards are renewed by hand, so a figure can be out of date. That the memory for 2027 is sold out is a press report, not a company's statement.
 
 ### Easter eggs: everyday moments (white dots)
 
@@ -836,7 +862,7 @@ Since 22 December 2026 the comparison follows the view. In the usual view it is 
 
 ## 6. Countries — Household pressure
 
-This is the core of the Countries section: eight yearly measures, plus one that combines three of them, of everyday life for ordinary households, for up to five countries side by side (28 countries in all: the US, Canada, the UK, Ireland, the Netherlands, Belgium, France, Hungary, Germany, Austria, Switzerland, Spain, Italy, Portugal, Greece, Poland, Romania, Slovakia, Czechia, Denmark, Norway, Sweden, Finland, Australia, Japan, China, India and Russia).
+This is the core of the Countries section: eight yearly measures, plus one that combines three of them, of everyday life for ordinary households, for up to five countries side by side (29 countries in all: the US, Canada, the UK, Ireland, the Netherlands, Belgium, France, Hungary, Germany, Austria, Switzerland, Spain, Italy, Portugal, Greece, Poland, Romania, Slovakia, Czechia, Denmark, Norway, Sweden, Finland, Australia, Japan, Taiwan, China, India and Russia).
 
 ### How the strip is drawn and coloured
 
@@ -849,52 +875,52 @@ This is the core of the Countries section: eight yearly measures, plus one that 
 - **One scale on screen.** The countries on screen share one scale per measure, symmetric around 100 and as wide as the largest move any of them made, with a minimum width so that small moves do not look large. Changing which countries are shown can change the scale. Level runs from 0 to the highest any country on screen reached.
 - **Colour.** The whole candle is green when the measure moved in the direction that is easier for households over the 20 years (first year against latest; Buy: latest against its average), red when it moved in the harder direction, and **violet (the page's own colour) when it moved less than 5%**. The 5% is a relative change of the measure itself: for the measures in per cent (Buffer, Unemployment), a move from 6.0% to 6.25% is about 4% and shows violet. The card also says whether the last 5 years alone were easier or harder.
 - **Dotted = provisional.** Annual data run about a year behind. For the current year (and sometimes the one before), a provisional point is built from the monthly or quarterly figures published so far, and drawn dotted. The card says how far the data reach (for example "2026: hourly earnings to Q2 and prices over the same months").
-- **Other marks.** An asterisk means the measure starts later than 2005 for that country (no comparable data before); "~" and dotted mean an estimate (Romania's Level); a value in grey means its latest year is more than two years behind the newest on screen; a dimmed Roof means it covers only a minority of people (see Roof).
+- **Other marks.** An asterisk means the measure starts later than 2005 for that country (no comparable data before); "~" and dotted mean an estimate (Romania's and Taiwan's Level); a value in grey means its latest year is more than two years behind the newest on screen; a dimmed Roof means it covers only a minority of people (see Roof).
 - **Bar widths.** For Buy and Roof, the two bars share their space in proportion to how people live: those who own outright (Buy) and those who rent or pay a mortgage (Roof).
 
 ### Level — median wage, US = 100
 
 **Shows.** Where the middle earner stands: the estimated median wage after adjusting for local prices, as a share of the US's in the same year. The only measure that compares countries with each other.
 
-**Sources.** OECD, Average annual wages (in US dollars at purchasing power parity, constant prices). Median-to-average ratio: Eurostat, Structure of Earnings Survey (earn_ses); for the US, the Bureau of Labor Statistics' Occupational Employment and Wage Statistics survey.
+**Sources.** OECD, Average annual wages (in US dollars at purchasing power parity, constant prices). Median-to-average ratio: Eurostat, Structure of Earnings Survey (earn_ses); for the US, the Bureau of Labor Statistics' Occupational Employment and Wage Statistics survey. Taiwan: average and median earnings from [Taiwan's statistics office (DGBAS)](https://eng.stat.gov.tw/) (Open Government Data License, version 1.0) and the price level of household spending in 2021 from the World Bank's [International Comparison Program](https://datacatalog.worldbank.org/search/dataset/0066092/international-comparison-program-2021) (CC BY 4.0).
 
 **Formula.** OECD average annual wage at purchasing power parity × the country's median-to-average wage ratio, divided by the same figure for the US, × 100.
 
-**Adjustments.** Romania: the OECD has no price-adjusted Romanian wage, so its wage in lei is converted with Eurostat's price levels (purchasing power parities), using several countries whose OECD figures are known to bring it to US dollars; it is marked as an estimate, and the card says how far those reference countries' conversions disagree. Years before 2018 are raised to offset Romania's 2018 shift of social contributions from employers to employees, which raised gross pay on paper without raising the cost of employing someone.
+**Adjustments.** Romania: the OECD has no price-adjusted Romanian wage, so its wage in lei is converted with Eurostat's price levels (purchasing power parities), using several countries whose OECD figures are known to bring it to US dollars; it is marked as an estimate, and the card says how far those reference countries' conversions disagree. Years before 2018 are raised to offset Romania's 2018 shift of social contributions from employers to employees, which raised gross pay on paper without raising the cost of employing someone. Taiwan is in none of the OECD's tables: its average wage is put in US dollars with the World Bank's comparison of consumer prices for 2021 and moved to the other years by its real wages; it is marked as an estimate. For eight other countries the same conversion lands between 8% below and 2% above the OECD's own figure.
 
-**Weak spots.** Japan, Australia and Canada use the average wage, not the median (no median-to-average survey is used for them), so their Level reads a little high. Purchasing power parities are themselves estimates. The OECD wage covers full-time-equivalent employees, not the self-employed or the jobless. China, India and Russia have no Level.
+**Weak spots.** Japan, Australia and Canada use the average wage, not the median (no median-to-average survey is used for them), so their Level reads a little high. Purchasing power parities are themselves estimates. The OECD wage covers full-time-equivalent employees, not the self-employed or the jobless. China, India and Russia have no Level. Taiwan's wage counts employees in industry and services, part-timers included and not converted to full-time, and leaves out government and school staff; the comparison above suggests that its Level may read a few per cent low.
 
 ### Pay — real median wage
 
 **Shows.** The middle earner's wage after inflation, 2005 = 100. Higher = pay goes further.
 
-**Sources.** OECD, Average annual wages (constant prices, national currency); Eurostat, Structure of Earnings Survey (median-to-average ratio); BLS for the US. Provisional year: OECD quarterly hourly earnings and monthly consumer prices.
+**Sources.** OECD, Average annual wages (constant prices, national currency); Eurostat, Structure of Earnings Survey (median-to-average ratio); BLS for the US. Taiwan: average monthly earnings with bonuses, their yearly median and average, and the consumer price index, all from its statistics office (DGBAS). Provisional year: OECD quarterly hourly earnings and monthly consumer prices; for Taiwan its monthly earnings, completed quarters only.
 
 **Formula.** OECD average annual wage after inflation × the median-to-average ratio, indexed to 2005.
 
-**Adjustments.** The Structure of Earnings Survey runs every four years (2006 to 2022 so far); the ratio for other years is estimated from the nearest rounds, and years after the latest round use the latest one. The UK left the survey after the 2018 round. The US uses the BLS survey's ratio.
+**Adjustments.** The Structure of Earnings Survey runs every four years (2006 to 2022 so far); the ratio for other years is estimated from the nearest rounds, and years after the latest round use the latest one. The UK left the survey after the 2018 round. The US uses the BLS survey's ratio. Taiwan's office publishes the median and the average every year; the years 2014 to 2025 are used, and earlier years use the 2014 ratio.
 
-**Weak spots.** The median is estimated, not measured each year. The provisional year rests on hourly earnings, which can move differently from annual pay (hours worked change). Japan, Australia and Canada: the average wage, not the median.
+**Weak spots.** The median is estimated, not measured each year. The provisional year rests on hourly earnings, which can move differently from annual pay (hours worked change). Japan, Australia and Canada: the average wage, not the median. Taiwan: industry and services only; the branches covered were widened in 2009 and in 2019, so those years are not fully comparable with the ones before.
 
 ### Buy — house prices ÷ income
 
 **Shows.** What a home costs compared with income, against the country's own 20-year average (= 100, the dashed line). The entry barrier for anyone who wants to buy: 120 means a home costs 20% more years of income than is normal for that country. Judged against the average, not a start year, because 2005–08 was a housing bubble in many countries.
 
-**Source.** OECD, Analytical house price indicators: price-to-income ratio (nominal house prices divided by nominal household disposable income per person). Provisional year: the OECD's quarterly figures, completed quarters only.
+**Source.** OECD, Analytical house price indicators: price-to-income ratio (nominal house prices divided by nominal household disposable income per person). Provisional year: the OECD's quarterly figures, completed quarters only. Taiwan: the Ministry of the Interior's housing price index, as [Taiwan's central bank](https://data.gov.tw/dataset/23854) republishes it, divided by disposable income per person from the statistics office's yearly survey of family income and expenditure (both Open Government Data License, version 1.0).
 
 **Formula.** The price-to-income ratio, divided by its average over the official years shown, × 100.
 
-**Weak spots.** It leaves out interest rates (Roof has them). It is a national average: big cities can be much worse. Hungary's series starts in 2007 and Romania's in 2009. Russia's stops in 2019.
+**Weak spots.** It leaves out interest rates (Roof has them). It is a national average: big cities can be much worse. Hungary's series starts in 2007 and Romania's in 2009. Russia's stops in 2019. Taiwan's starts in 2016, the first year in the freely licensed copy of its index, so its 100 is the average of ten years and not of twenty; it uses the index of each year's fourth quarter, not the year's average; and it has no provisional year. It is our own ratio, not the ministry's published one, which divides the price of a middle home by the income of a middle household.
 
 ### Roof — rent or mortgage ÷ income
 
 **Shows.** What a roof costs out of income, 2005 = 100 (or the first year with data). Higher = housing takes more of income.
 
-**Sources.** Rents: OECD rent price index, extended by monthly consumer-price rents (OECD or Eurostat) for the latest months. House prices and incomes: OECD price-to-income ratio. Mortgage rates: the Bank of England (quoted 2-year fixed rate, 75% loan-to-value) for the UK; the ECB's bank interest rate statistics (new loans to households for house purchase) for the euro area countries (for Greece, the ECB's cost-of-borrowing indicator for house purchase, a composite of the same new-loan rates, because the plain rate has no Greek figures from late 2010 to mid-2017), and for Hungary, Poland, Romania, Sweden, Denmark and Czechia through their central banks; [Statistics Norway](https://www.ssb.no/en/statbank/table/07200) for Norway (the rate on households' outstanding loans secured on dwellings, CC BY 4.0); Freddie Mac's Primary Mortgage Market Survey (30-year fixed) for the US; the Swiss National Bank (new 5-year fixed-rate mortgages); the Reserve Bank of Australia (banks' discounted variable rate for owner-occupiers); the Bank of Canada (chartered banks' posted 5-year conventional mortgage rate). How people live: Eurostat EU-SILC, distribution of population by tenure status (ilc_lvho02); for the US, the Census Bureau's Housing Vacancy Survey and American Community Survey; for Australia, the 2021 ABS Census; for Canada, Statistics Canada's 2021 Census.
+**Sources.** Rents: OECD rent price index, extended by monthly consumer-price rents (OECD or Eurostat) for the latest months. House prices and incomes: OECD price-to-income ratio. Mortgage rates: the Bank of England (quoted 2-year fixed rate, 75% loan-to-value) for the UK; the ECB's bank interest rate statistics (new loans to households for house purchase) for the euro area countries (for Greece, the ECB's cost-of-borrowing indicator for house purchase, a composite of the same new-loan rates, because the plain rate has no Greek figures from late 2010 to mid-2017), and for Hungary, Poland, Romania, Sweden, Denmark and Czechia through their central banks; [Statistics Norway](https://www.ssb.no/en/statbank/table/07200) for Norway (the rate on households' outstanding loans secured on dwellings, CC BY 4.0); Freddie Mac's Primary Mortgage Market Survey (30-year fixed) for the US; the Swiss National Bank (new 5-year fixed-rate mortgages); the Reserve Bank of Australia (banks' discounted variable rate for owner-occupiers); the Bank of Canada (chartered banks' posted 5-year conventional mortgage rate). How people live: Eurostat EU-SILC, distribution of population by tenure status (ilc_lvho02); for the US, the Census Bureau's Housing Vacancy Survey and American Community Survey; for Australia, the 2021 ABS Census; for Canada, Statistics Canada's 2021 Census. Taiwan: the rent part of its consumer price index, house prices and incomes as under Buy, the [central bank's](https://data.gov.tw/dataset/6551) average rate on new housing loans of five major banks, the 2020 census for renters, and the [Joint Credit Information Center, Taiwan](https://data.gov.tw/dataset/13373) for the number of people with a home loan.
 
 **Formula.** A blend of two costs, each indexed: (1) rent ÷ wages; (2) the monthly payment on a new 25-year mortgage for a typical home ÷ income, i.e. the price-to-income ratio × the repayment on that year's average mortgage rate. The two are weighted by how many people rent and how many pay a mortgage in that country, taken from the latest survey year and held fixed, so the line moves with costs, not with changes in who owns. People who own outright pay neither and are left out.
 
-**Adjustments.** Roof starts when a full year of mortgage rates exists: 2008 for Slovakia and Switzerland; 2009 for Norway; 2018 for Hungary, Poland, Romania, Sweden, Denmark and Czechia (the central banks' series of loans in national currency start in late 2017; before that most Hungarian mortgages were in Swiss francs). The current year uses the mortgage rates, rents, house prices and wages published so far.
+**Adjustments.** Roof starts when a full year of mortgage rates exists: 2008 for Slovakia and Switzerland; 2009 for Norway; 2018 for Hungary, Poland, Romania, Sweden, Denmark and Czechia (the central banks' series of loans in national currency start in late 2017; before that most Hungarian mortgages were in Swiss francs). Taiwan's starts in 2016, when its house prices do. The current year uses the mortgage rates, rents, house prices and wages published so far.
 
 **Weak spots.**
 - Where most people own outright (Hungary, Poland, Romania, Slovakia), Roof describes a minority; it is dimmed and the card gives the share it covers.
@@ -904,13 +930,14 @@ This is the core of the Countries section: eight yearly measures, plus one that 
 - Switzerland: about 60% of people rent, the most in Europe, so Roof is mostly rents. The UK's tenure shares come from its last EU survey (2018).
 - Norway's rate is the rate on all outstanding mortgages, not on new ones (no new-loan series reaches back before 2014). Most Norwegian mortgages have floating rates, and since 2014 the two have been within about 0.2 points of each other each year.
 - Canada's rate is the banks' posted 5-year rate, which runs above what most borrowers actually pay; read its trend, not its level.
-- The tenure shares for the US, Canada and Australia count households; the EU survey counts people.
+- The tenure shares for the US, Canada, Australia and Taiwan count households; the EU survey counts people.
+- Taiwan: no survey of how many households pay a mortgage was found, so that share (25.5%) is our estimate: the people with a home loan in November 2020 divided by the households of that month's census. Two people of one household can each have a loan, and a borrower need not live in the home. With the 10.9% who rent, Roof covers a little over a third of households; the rest, which the page shows as owning outright, includes about one household in ten that lives in a home owned by family, lent or provided. The rent index there is mostly the rent that owners are counted as paying themselves.
 
 ### Fuel — energy prices ÷ wages
 
 **Shows.** Consumer prices of household energy and motor fuel compared with the estimated median wage, 2005 = 100. Higher = energy takes more of a wage.
 
-**Sources.** OECD consumer prices (household energy and fuels and lubricants for personal transport); Eurostat HICP energy for Romania (the OECD has no Romanian consumer prices) and where Eurostat's monthly figures reach further. Wages as for Pay, before inflation.
+**Sources.** OECD consumer prices (household energy and fuels and lubricants for personal transport); Eurostat HICP energy for Romania (the OECD has no Romanian consumer prices) and where Eurostat's monthly figures reach further; Taiwan's statistics office for Taiwan (gas, electricity and motor fuel). Wages as for Pay, before inflation.
 
 **Formula.** Energy price index ÷ nominal median wage, indexed to 2005.
 
@@ -920,25 +947,25 @@ This is the core of the Countries section: eight yearly measures, plus one that 
 
 **Shows.** Consumer prices of food and non-alcoholic drinks compared with the estimated median wage, 2005 = 100. Higher = food takes more of a wage.
 
-**Sources.** OECD consumer prices (food and non-alcoholic beverages); Eurostat HICP for Romania and where it reaches further. Wages as for Fuel.
+**Sources.** OECD consumer prices (food and non-alcoholic beverages); Eurostat HICP for Romania and where it reaches further; Taiwan's statistics office for Taiwan. Wages as for Fuel.
 
 **Formula.** Food price index ÷ nominal median wage, indexed to 2005.
 
-**Weak spots.** Average prices, not what low-income households buy. Japan's OECD food series stops in 2020.
+**Weak spots.** Average prices, not what low-income households buy. Japan's OECD food series stops in 2020. Taiwan's food prices include eating out and alcohol, which the other countries' leave out.
 
 ### Essentials — housing, energy and food ÷ wages
 
 **Shows.** Roof, Fuel and Food combined into one line, 2005 = 100: how much of a wage the essentials take, compared with 2005. Higher = essentials take more of a wage. It already allows for wages, so it does not cancel out against Pay: Pay up and Essentials up means wages go further overall, but housing, energy and food take a bigger share of them. Shown in the short view in place of the three; Buy and Buffer are not part of it.
 
-**Sources.** The three measures as described under Roof, Fuel and Food. Weights: OECD national accounts, household final consumption expenditure by purpose; OECD consumer price index item weights; for Romania's energy weights, Eurostat's harmonised index of consumer prices item weights (prc_hicp_inw); for Canada's energy weights, Statistics Canada's consumer price index basket weights (2005 basket).
+**Sources.** The three measures as described under Roof, Fuel and Food. Weights: OECD national accounts, household final consumption expenditure by purpose; OECD consumer price index item weights; for Romania's energy weights, Eurostat's harmonised index of consumer prices item weights (prc_hicp_inw); for Canada's energy weights, Statistics Canada's consumer price index basket weights (2005 basket); for Taiwan, its statistics office's consumer price index basket weights (2021 basket).
 
 **Formula.** Each year's change is the weighted average of the three measures' changes that year; the line starts at 100 in 2005. The weights are each country's household spending in 2005 (or the nearest year after) on food and non-alcoholic drinks; on home energy, raised by the consumer price index's own ratio of home energy plus motor fuel to home energy alone, since Fuel covers both; and on housing (actual and imputed rents) multiplied by the share of people who rent or pay a mortgage, because people who own outright pay neither and Roof leaves them out. The three are scaled to add up to 100%, and stay fixed over the years. The card shows each country's weights and where each part stands.
 
-**Adjustments.** Where Roof starts later (Slovakia and Switzerland 2008; Norway 2009; Hungary, Poland, Romania, Sweden, Denmark and Czechia 2018), Essentials is built from Fuel and Food until then and Roof joins with its second year. Where the national accounts have no breakdown by purpose (Switzerland, Japan, Norway), the consumer price index weights stand in: food, energy and motor fuel, and rents scaled up from renters to renters plus mortgage payers. Japan has no Roof, so its Essentials is energy and food only. The line ends in the last year that all of the country's parts reach. A year is provisional (dotted) when any part is.
+**Adjustments.** Where Roof starts later (Slovakia and Switzerland 2008; Norway 2009; Taiwan 2016; Hungary, Poland, Romania, Sweden, Denmark and Czechia 2018), Essentials is built from Fuel and Food until then and Roof joins with its second year. Where the national accounts have no breakdown by purpose (Switzerland, Japan, Norway), the consumer price index weights stand in: food, energy and motor fuel, and rents scaled up from renters to renters plus mortgage payers. Taiwan also uses its consumer price index's weights: food without eating out and alcohol, energy and motor fuel, and rents (including the rent owners are counted as paying themselves) multiplied by the share who rent or pay a mortgage. Japan has no Roof, so its Essentials is energy and food only. The line ends in the last year that all of the country's parts reach. A year is provisional (dotted) when any part is.
 
 **Weak spots.**
 - The weights are a choice, stated here: other reasonable choices (equal thirds, or the weights of a later year) would give a somewhat different line.
-- Weights are held at 2005: since then, what households spend on each has shifted, most of all for energy.
+- Weights are held at 2005 (Taiwan: 2021, the only basket read): since then, what households spend on each has shifted, most of all for energy.
 - Where few people rent or pay a mortgage (Hungary, Poland, Romania, Slovakia), housing has a small weight and Essentials mostly follows food and energy; in Romania, food is most of it.
 - It inherits each part's weak spots (Roof's mix of mortgage rate types, Fuel and Food being price indices rather than bills).
 - Imputed rents in the national accounts stand in for the housing costs of mortgage payers, which they only approximate.
@@ -951,13 +978,13 @@ This is the core of the Countries section: eight yearly measures, plus one that 
 
 **Formula.** The survey's percentage as published (US: 100% minus the share who could cover it).
 
-**Weak spots.** The US survey asks a different question, so compare its trend, not its level, with Europe's; it starts in 2013. The UK left the EU survey after 2018. Japan, Australia, Canada, China, India and Russia have no comparable survey on the page. The EU survey's "unexpected expense" is a set amount per country, tied to its poverty line.
+**Weak spots.** The US survey asks a different question, so compare its trend, not its level, with Europe's; it starts in 2013. The UK left the EU survey after 2018. Japan, Taiwan, Australia, Canada, China, India and Russia have no comparable survey on the page. The EU survey's "unexpected expense" is a set amount per country, tied to its poverty line.
 
 ### Unemployment (Jobs)
 
 **Shows.** The share of the labour force (people working or looking for work, aged 15 and over) who are unemployed, on the ILO definition, so it is comparable across countries. The card gives the youth rate (15–24).
 
-**Sources.** OECD, Infra-annual labour statistics (annual and monthly unemployment rates). China, India and Russia: ILO modelled estimates via the World Bank (World Development Indicators).
+**Sources.** OECD, Infra-annual labour statistics (annual and monthly unemployment rates). China, India and Russia: ILO modelled estimates via the World Bank (World Development Indicators). Taiwan: the labour force survey of its statistics office (DGBAS), yearly and monthly.
 
 **Formula.** The rate as published. Provisional year: the average of the monthly rates published so far (the card names the months).
 
@@ -977,6 +1004,7 @@ This is the core of the Countries section: eight yearly measures, plus one that 
 - **Switzerland:** Roof starts in 2008 and is mostly rents; Unemployment starts in 2010.
 - **Australia:** average wage, not median; no Buffer.
 - **Japan:** average wage, not median; no Roof or Buffer; food and energy prices stop in 2020.
+- **Taiwan:** every figure is from its own agencies, because the OECD and Eurostat publish none; Level is an estimate; no Buffer; Buy and Roof start in 2016 and end in 2025; the share of households with a mortgage is our estimate; food prices include eating out. No market cards, news or illness figures are shown for it.
 - **China:** only Unemployment (an ILO model estimate). The OECD has no Chinese wage, house-price or energy-price series, and ILOSTAT's Chinese earnings stop in 2022.
 - **India:** only Unemployment (an ILO model estimate). No comparable Indian wage, house-price or energy-price series is used.
 - **Russia:** only Unemployment (an ILO model estimate) and Buy to 2019. Russia stopped reporting to the OECD in 2022.
