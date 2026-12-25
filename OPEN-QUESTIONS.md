@@ -108,7 +108,7 @@ How to answer one: open an issue with the form "Propose an improvement" and name
 
 ### D6. AI in depth: the three things we could not measure well
 Under the Digital globe the page now pictures AI as a brain being built: the chips are the
-brain matter, the method is the thinking, and what it changes on the internet is the effect
+brain matter, the method is the thinking, and what it changes on the internet is the effect.
 Three parts of it rest on thin ground.
 *Methods: "AI in depth".*
 
