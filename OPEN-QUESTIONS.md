@@ -108,19 +108,39 @@ How to answer one: open an issue with the form "Propose an improvement" and name
 
 ### D6. AI in depth: the three things we could not measure well
 Under the Digital globe the page now pictures AI as a brain being built: the chips are the
-brain matter, the method is the thinking, and what it changes on the internet is the effect.
+brain matter, the algorithms are the thinking, and what it changes on the internet is the effect.
 Three parts of it rest on thin ground.
 *Methods: "AI in depth".*
 
 - **Where the chips are.** For most AI chips sold, nobody outside knows where they stand. We
   show who owns them beside what is known in each owner's part of the world, which is a hint
   and not a map. Is there an open source that places more of them?
-- **How fast the method improves.** Our figure was estimated for 2012 to 2023 and is carried
+- **How fast the algorithms improve.** Our figure was estimated for 2012 to 2023 and is carried
   forward. Is there a published, open figure for the years since, above all for the largest
   systems?
 - **Who writes the code.** We show more code projects started and far fewer questions asked,
   and read the two together. Neither shows who wrote the code. Is there an open count that
   does, and that is not one company's own?
+
+### D7. AI data centres we cannot place
+The list of large AI data centres gives an address for each site, not a position. We work the
+place out from the address, and a site without a usable address is left off the globe and out
+of its country's count and power. On 26 December 2026 that was 8 of 101 sites.
+*Methods: "AI data centres".*
+
+- Is there a public source that says where such a site stands (a town is enough)?
+- A mark stands on the middle of a postal area or a town, not on the building. Is there an
+  open list with positions that we could use instead?
+
+### D8. Two counts set against their trend: is a straight line right?
+Flaws under attack and ransomware claims have risen year after year, so each is now set
+against its trend, a straight line through its earlier 30-day periods, and not against the
+middle of them. Both sped up in 2026 and stand far above that line.
+*Methods: "The candles".*
+
+- Is a straight line the fair trend for a count that speeds up, or would a curve be more
+  honest? A curve calls a fast rise normal sooner.
+- How much of each rise is wider counting, and can that be taken out?
 
 ---
 
