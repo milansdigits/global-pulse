@@ -6,7 +6,7 @@ How to cite: If you use these methods, figures or visuals, please credit: Global
 
 © 2026 Flowing Digits. This text and the page's own design and wording: all rights reserved; you may quote them with credit. Data and text from the sources named keep their own licences: text adapted from Wikipedia stays under CC BY-SA 4.0, and material under a non-commercial licence stays non-commercial. Use for training AI models is reserved (also within the meaning of Article 4(3) of EU Directive 2019/790); reading, searching and quoting with credit are welcome.
 
-Last reviewed: 25 December 2026
+Last reviewed: 26 December 2026
 
 **Please read with this in mind.**
 - Every figure is shown as its source publishes it and can be late, revised or wrong. Changes, ranges, indices and shares worked out from those figures are our own calculations, and can be wrong too. The page is offered as it is, with no guarantee that it is complete, current or free of errors.

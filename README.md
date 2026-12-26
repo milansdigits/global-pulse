@@ -72,7 +72,7 @@ Everything in this repository is offered under
 published on the site and keeps the notice at its own top. By opening an issue or a pull
 request you agree that what you write here is offered under the same CC BY 4.0 licence.
 
-The copy of the Methods here is the one that was live on 25 December 2026. The live one is at
+The copy of the Methods here is the one that was live on 26 December 2026. The live one is at
 <https://globalpulse.flowingdigits.com/methods.md>; if the two differ, the live one counts.
 
 ## Contact
